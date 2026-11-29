@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "sketch-lab: a reproducible accuracy-vs-memory study of streaming sketches"
+type: software
+version: 0.1.0
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/Subhamsharm25/sketch-lab"
+abstract: "An empirical, fully reproducible study of two streaming sketches - the Count-Min Sketch for frequency and heavy-hitter estimation, and HyperLogLog for cardinality - measured against exact baselines. It confirms that Count-Min error shrinks as 1/width while never underestimating, that its eps*N error bound holds for at least 1-delta of items, and that HyperLogLog's relative error tracks the theoretical 1.04/sqrt(m) standard error, all in constant or sub-linear memory."
+keywords: [count-min-sketch, hyperloglog, streaming-algorithms, sketches, cardinality-estimation, heavy-hitters, probabilistic-data-structures, accuracy-vs-memory]
+authors:
+  - family-names: "Sharma"
+    given-names: "Subham"
+references:
+  - type: article
+    title: "An improved data stream summary: the count-min sketch and its applications"
+    authors:
+      - family-names: "Cormode"
+        given-names: "Graham"
+      - family-names: "Muthukrishnan"
+        given-names: "S."
+    year: 2005
+  - type: conference-paper
+    title: "HyperLogLog: the analysis of a near-optimal cardinality estimation algorithm"
+    authors:
+      - family-names: "Flajolet"
+        given-names: "Philippe"
+      - family-names: "Fusy"
+        given-names: "Eric"
+      - family-names: "Gandouet"
+        given-names: "Olivier"
+      - family-names: "Meunier"
+        given-names: "Frederic"
+    year: 2007

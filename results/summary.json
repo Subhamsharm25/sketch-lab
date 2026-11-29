@@ -1,0 +1,195 @@
+{
+  "config": {
+    "cms_depth": 5,
+    "cms_widths": [
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096
+    ],
+    "e4_delta": 0.01,
+    "e4_eps": 0.001,
+    "hll_ps": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "hll_trials": 20,
+    "n_events": 500000,
+    "n_keys": 50000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "topk": 20,
+    "zipf_s": 1.07
+  },
+  "e1": {
+    "1024": {
+      "exact_memory_bytes": 577862,
+      "max_err": 751,
+      "mean_abs_err": 113.16535205339896,
+      "mean_err_frac": 0.00022633070410679794,
+      "memory_bytes": 40960,
+      "min_err": 26,
+      "underestimates": 0
+    },
+    "128": {
+      "exact_memory_bytes": 577862,
+      "max_err": 12909,
+      "mean_abs_err": 1558.5652281321445,
+      "mean_err_frac": 0.0031171304562642886,
+      "memory_bytes": 5120,
+      "min_err": 795,
+      "underestimates": 0
+    },
+    "2048": {
+      "exact_memory_bytes": 577862,
+      "max_err": 342,
+      "mean_abs_err": 44.029960270026656,
+      "mean_err_frac": 8.805992054005331e-05,
+      "memory_bytes": 81920,
+      "min_err": 2,
+      "underestimates": 0
+    },
+    "256": {
+      "exact_memory_bytes": 577862,
+      "max_err": 2957,
+      "mean_abs_err": 664.3129157659916,
+      "mean_err_frac": 0.0013286258315319834,
+      "memory_bytes": 10240,
+      "min_err": 317,
+      "underestimates": 0
+    },
+    "4096": {
+      "exact_memory_bytes": 577862,
+      "max_err": 114,
+      "mean_abs_err": 16.01965968457136,
+      "mean_err_frac": 3.2039319369142713e-05,
+      "memory_bytes": 163840,
+      "min_err": 0,
+      "underestimates": 0
+    },
+    "512": {
+      "exact_memory_bytes": 577862,
+      "max_err": 1603,
+      "mean_abs_err": 278.2175039077589,
+      "mean_err_frac": 0.0005564350078155177,
+      "memory_bytes": 20480,
+      "min_err": 84,
+      "underestimates": 0
+    }
+  },
+  "e2": {
+    "1024": {
+      "memory_bytes": 40960,
+      "precision_mean": 1.0,
+      "recall_mean": 1.0
+    },
+    "128": {
+      "memory_bytes": 5120,
+      "precision_mean": 0.8300000000000001,
+      "recall_mean": 0.8300000000000001
+    },
+    "2048": {
+      "memory_bytes": 81920,
+      "precision_mean": 1.0,
+      "recall_mean": 1.0
+    },
+    "256": {
+      "memory_bytes": 10240,
+      "precision_mean": 0.9800000000000001,
+      "recall_mean": 0.9800000000000001
+    },
+    "4096": {
+      "memory_bytes": 163840,
+      "precision_mean": 1.0,
+      "recall_mean": 1.0
+    },
+    "512": {
+      "memory_bytes": 20480,
+      "precision_mean": 0.9800000000000001,
+      "recall_mean": 0.9800000000000001
+    }
+  },
+  "e3": {
+    "10": {
+      "exact_memory_bytes": 400000,
+      "m": 1024,
+      "memory_bytes": 1024,
+      "rel_err_mean": 0.02225536159051019,
+      "rel_err_std": 0.01683931132468677,
+      "theory_se": 0.0325,
+      "true_cardinality": 50000
+    },
+    "12": {
+      "exact_memory_bytes": 400000,
+      "m": 4096,
+      "memory_bytes": 4096,
+      "rel_err_mean": 0.011653432278064596,
+      "rel_err_std": 0.00776060342176016,
+      "theory_se": 0.01625,
+      "true_cardinality": 50000
+    },
+    "14": {
+      "exact_memory_bytes": 400000,
+      "m": 16384,
+      "memory_bytes": 16384,
+      "rel_err_mean": 0.009474462365158347,
+      "rel_err_std": 0.0063201485770990815,
+      "theory_se": 0.008125,
+      "true_cardinality": 50000
+    },
+    "4": {
+      "exact_memory_bytes": 400000,
+      "m": 16,
+      "memory_bytes": 16,
+      "rel_err_mean": 0.1878922494963253,
+      "rel_err_std": 0.133823797147241,
+      "theory_se": 0.26,
+      "true_cardinality": 50000
+    },
+    "6": {
+      "exact_memory_bytes": 400000,
+      "m": 64,
+      "memory_bytes": 64,
+      "rel_err_mean": 0.09826811214319324,
+      "rel_err_std": 0.06794029488021178,
+      "theory_se": 0.13,
+      "true_cardinality": 50000
+    },
+    "8": {
+      "exact_memory_bytes": 400000,
+      "m": 256,
+      "memory_bytes": 256,
+      "rel_err_mean": 0.04214397399121482,
+      "rel_err_std": 0.02203868731010725,
+      "theory_se": 0.065,
+      "true_cardinality": 50000
+    }
+  },
+  "e4": {
+    "coverage_mean": 1.0,
+    "coverage_min": 1.0,
+    "delta": 0.01,
+    "depth": 5,
+    "eps": 0.001,
+    "per_seed": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "target_coverage": 0.99,
+    "width": 2719
+  }
+}
